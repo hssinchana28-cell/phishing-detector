@@ -1,0 +1,50 @@
+{
+  "dataset": {
+    "total_samples": 5333,
+    "phishing_count": 761,
+    "legitimate_count": 4572,
+    "indian_samples_added": 119,
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "models": {
+    "logistic_regression": {
+      "accuracy": 0.9794,
+      "precision": 0.8916,
+      "recall": 0.9737,
+      "f1": 0.9308,
+      "confusion_matrix": [
+        [
+          897,
+          18
+        ],
+        [
+          4,
+          148
+        ]
+      ]
+    },
+    "naive_bayes": {
+      "accuracy": 0.9869,
+      "precision": 0.9539,
+      "recall": 0.9539,
+      "f1": 0.9539,
+      "confusion_matrix": [
+        [
+          908,
+          7
+        ],
+        [
+          7,
+          145
+        ]
+      ]
+    }
+  },
+  "selected_model": "naive_bayes",
+  "selection_criterion": "highest F1 on the phishing class",
+  "confusion_matrix_labels": [
+    "Legitimate",
+    "Phishing"
+  ]
+}

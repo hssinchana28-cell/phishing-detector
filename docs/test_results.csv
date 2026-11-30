@@ -1,0 +1,29 @@
+id,category,expected_label,predicted_label,correct,confidence,risk_level,phishing_score,warnings
+1,KYC scam,Phishing,Phishing,True,0.8192,High,0.8192,"Urgency language detected: ""immediately"", ""will be blocked"" | Financial threat or impersonation detected: ""KYC"", ""kyc"" | Contains a suspicious link | URL uses a suspicious domain extension (.xyz) | URL does not use HTTPS | URL domain contains multiple hyphens | URL contains words commonly used in scams (login/verify/kyc…)"
+2,KYC/PAN scam,Phishing,Phishing,True,0.7317,Medium,0.7317,"Urgency language detected: ""will be suspended"" | Contains a suspicious link | URL is shortened, so the real destination is hidden | URL does not use HTTPS"
+3,UPI refund scam,Phishing,Phishing,True,0.8182,High,0.8182,Asks for sensitive information (OTP / PIN / password / card details)
+4,UPI collect scam,Phishing,Phishing,True,0.8146,High,0.8146,Asks for sensitive information (OTP / PIN / password / card details)
+5,OTP scam,Phishing,Phishing,True,0.8631,High,0.8631,"Asks for sensitive information (OTP / PIN / password / card details) | Financial threat or impersonation detected: ""KYC"""
+6,OTP + urgency,Phishing,Phishing,True,0.8655,High,0.8655,"Asks for sensitive information (OTP / PIN / password / card details) | Urgency language detected: ""will be blocked"""
+7,Lottery scam,Phishing,Phishing,True,0.7888,High,0.7888,"Prize or lottery wording detected: ""You have won"", ""Congratulations"", ""lucky draw"""
+8,Reward points scam,Phishing,Phishing,True,0.7974,High,0.7974,"Urgency language detected: ""expire today"" | Prize or lottery wording detected: ""reward points"" | Contains a suspicious link | URL uses a suspicious domain extension (.click) | URL does not use HTTPS"
+9,Utility scam,Phishing,Phishing,True,0.7606,High,0.7606,"Urgency language detected: ""immediately"", ""will be disconnected"""
+10,Courier/customs scam,Phishing,Phishing,True,0.8205,High,0.8205,"Urgency language detected: ""within 12 hours"" | Financial threat or impersonation detected: ""customs"" | Message requests payment or financial action | Contains a suspicious link | URL uses a suspicious domain extension (.cfd) | URL does not use HTTPS | URL domain contains multiple hyphens"
+11,Card scam,Phishing,Phishing,True,0.85,High,0.85,Asks for sensitive information (OTP / PIN / password / card details) | Contains a suspicious link | URL uses an IP address instead of a domain name | URL does not use HTTPS | URL contains words commonly used in scams (login/verify/kyc…)
+12,Tax refund scam,Phishing,Phishing,True,0.8512,High,0.8512,"Asks for sensitive information (OTP / PIN / password / card details) | Financial threat or impersonation detected: ""Income Tax"" | Contains a suspicious link | URL uses a suspicious domain extension (.top) | URL does not use HTTPS | URL domain contains multiple hyphens | URL contains words commonly used in scams (login/verify/kyc…)"
+13,Job scam,Phishing,Phishing,True,0.6856,Medium,0.6856,"Urgency language detected: ""Last chance"""
+14,English prize SMS,Phishing,Phishing,True,0.79,High,0.79,"Prize or lottery wording detected: ""WINNER"", ""prize"""
+15,Bank OTP,Legitimate,Phishing,False,0.5418,Medium,0.5418,
+16,Debit alert,Legitimate,Legitimate,True,0.5188,Medium,0.4812,
+17,Credit alert,Legitimate,Legitimate,True,0.5956,Medium,0.4044,
+18,Food delivery,Legitimate,Legitimate,True,0.7805,Low,0.2195,
+19,Train ticket,Legitimate,Legitimate,True,0.8952,Low,0.1048,
+20,Recharge,Legitimate,Phishing,False,0.5592,Medium,0.5592,
+21,Appointment,Legitimate,Legitimate,True,0.9669,Low,0.0331,
+22,Friend chat,Legitimate,Legitimate,True,0.998,Low,0.002,
+23,Work message,Legitimate,Legitimate,True,0.6904,Low,0.3096,
+24,Bill generated,Legitimate,Legitimate,True,0.8119,Low,0.1881,
+25,Delivery with real URL,Legitimate,Legitimate,True,0.831,Low,0.169,
+26,Family chat,Legitimate,Legitimate,True,0.9998,Low,0.0002,
+27,College notice,Legitimate,Legitimate,True,0.9828,Low,0.0172,
+28,Security notice,Legitimate,Legitimate,True,0.8395,Low,0.1605,

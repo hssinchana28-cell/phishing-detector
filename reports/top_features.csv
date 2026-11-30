@@ -1,0 +1,31 @@
+feature,importance,class
+claim,6.093521686619233,Phishing
+prize,5.9136180855654725,Phishing
+tone,5.5651689318197635,Phishing
+your mobil,5.452080587819266,Phishing
+guarante,5.386400093150316,Phishing
+numtoken prize,5.358381631483509,Phishing
+numtoken cash,5.3552487832651705,Phishing
+ppm,5.300397671764382,Phishing
+rington,5.296413417987612,Phishing
+numtoken now,5.154291197697281,Phishing
+cs,5.105164575058037,Phishing
+aadhaar,5.045902213799554,Phishing
+pobox,5.010119292164603,Phishing
+stop numtoken,4.9825702933850256,Phishing
+phonetoken now,4.938291829008019,Phishing
+gt,-4.8696007974296815,Legitimate
+lt,-4.863473481356483,Legitimate
+lt gt,-4.7813919406872385,Legitimate
+lor,-4.6794120788536055,Legitimate
+say,-4.362586528995189,Legitimate
+later,-4.304918466863786,Legitimate
+lol,-4.200336390287072,Legitimate
+anyth,-4.075942299669109,Legitimate
+sure,-3.9987248230206642,Legitimate
+someth,-3.962542415940618,Legitimate
+watch,-3.93405411679314,Legitimate
+finish,-3.9245077532922377,Legitimate
+happi,-3.9202586878881025,Legitimate
+sleep,-3.891980002223203,Legitimate
+plan,-3.8256943175855334,Legitimate
